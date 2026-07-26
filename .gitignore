@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# Environment
+.env
+!.env.example
+
+# Models (large binaries — document how to fetch instead)
+models/
+*.onnx
+*.bin
+*.pt
+
+# Audio artifacts
+*.wav
+*.mp3
+recordings/
+
+# Benchmark raw output (summaries live in docs/benchmarks.md)
+scripts/bench/results/*.json
+
+# OS
+.DS_Store
+Thumbs.db
